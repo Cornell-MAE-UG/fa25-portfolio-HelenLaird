@@ -2,8 +2,7 @@
 layout: project
 title: Ethical Analysis of the Boeing 737 MAX
 description: Ethical Analysis
-technologies: 
-image: /assets/images/heart_cover_final.png
+image: /assets/images/boeing-crash.png
 ---
 
 ## Introduction

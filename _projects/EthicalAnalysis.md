@@ -2,6 +2,7 @@
 layout: project
 title: Ethical Analysis of the Boeing 737 MAX
 description: Ethical Analysis
+technologies: [Luegenbiehl Framework, ASME Code of Ethics, Stakeholder Analysis]
 image: /assets/images/boeing-crash.png
 ---
 

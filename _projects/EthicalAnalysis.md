@@ -53,5 +53,7 @@ image: /assets/images/boeing-crash.png
 ## References
 
  [1] U.S. DOT Office of Inspector General, Timeline of Activities Leading to the Certification of the Boeing 737 MAX 8 Aircraft, Report AV2020037, June 2020.
+ 
  [2] J. Herkert, J. Borenstein, K. Miller, "The Boeing 737 MAX: Lessons for Engineering Ethics," Science and Engineering Ethics, 2020.
+ 
  [3] ASME, Code of Ethics of Engineers.

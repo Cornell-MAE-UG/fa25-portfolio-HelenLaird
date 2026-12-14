@@ -18,7 +18,7 @@ image: /assets/images/blade_cad.png
 
 &emsp;&emsp;We tested the rotor in a wind tunnel at 4, 5 and 6 m/s. Wind speed came from a Pitot-static tube, and an electromagnetic brake loaded the rotor. We swept the brake voltage coarsely and then finely until stall, logging six samples per setting, and computed shaft power (P = τω), power coefficient and tip speed ratio at each point.
 
-![Measured power versus rotor speed at 4, 5 and 6 m/s](/assets/images/power_curves.png)
+![Measured power versus rotor speed at 4, 5 and 6 m/s](assets/images/power_curves.png)
 
 *Measured power vs. rotor speed at 4, 5 and 6 m/s. Each point is the mean of six samples.*
 
